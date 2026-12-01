@@ -1,5 +1,8 @@
 <application>
   <component name="AirOnboardingSettings"><![CDATA[{
+  "answeredShortcutTakeovers": [
+    "AGENT_SESSIONS_NUMBER_SHORTCUT"
+  ],
   "shownShortcutTakeoverNotices": {
     "AGENT_SESSIONS_NUMBER_SHORTCUT": 1796139266820
   },

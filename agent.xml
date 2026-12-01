@@ -7,7 +7,16 @@
   "agentEnablementOverridesBySource": {
     "managed:claude": false,
     "discovered:claude": true,
-    "custom:claude": false
+    "custom:claude": false,
+    "managed:junie": false,
+    "discovered:junie": false,
+    "custom:junie": false,
+    "managed:codex": false,
+    "discovered:codex": false,
+    "custom:codex": false,
+    "managed:github-copilot": false,
+    "discovered:github-copilot": false,
+    "custom:github-copilot": false
   },
   "agentLaunchPreferences": {
     "claude": {
