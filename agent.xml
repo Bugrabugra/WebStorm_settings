@@ -1,0 +1,21 @@
+<application>
+  <component name="AgentCommitMessage"><![CDATA[{}]]></component>
+  <component name="AgentCommitMessageAgent"><![CDATA[{}]]></component>
+  <component name="AgentGeneral"><![CDATA[{}]]></component>
+  <component name="AgentSessionPresetState"><![CDATA[{}]]></component>
+  <component name="AgentSessionProviderSettings"><![CDATA[{
+  "agentEnablementOverridesBySource": {
+    "managed:claude": false,
+    "discovered:claude": true,
+    "custom:claude": false
+  },
+  "agentLaunchPreferences": {
+    "claude": {
+      "interactionSurfaceId": "terminal"
+    }
+  },
+  "lastEnabledEntryKindByAgentId": {
+    "claude": "DISCOVERED"
+  }
+}]]></component>
+</application>
