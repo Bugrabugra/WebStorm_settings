@@ -286,8 +286,8 @@
             <option name="iconPack" />
           </RegexAssociation>
           <RegexAssociation>
-            <option name="matcher" value="^[\._]?(excludes?|external|outputs?|exports?|exported)$" />
-            <option name="pattern" value="^[\._]?(excludes?|external|outputs?|exports?|exported)$" />
+            <option name="matcher" value="^[\._]?(excludes?|externals?|outputs?|exports?|exported)$" />
+            <option name="pattern" value="^[\._]?(excludes?|externals?|outputs?|exports?|exported)$" />
             <option name="defaultState" value="false" />
             <option name="touched" value="true" />
             <option name="iconType" value="FOLDER" />
@@ -296,6 +296,58 @@
             <option name="iconColor" />
             <option name="folderColor" value="ff8a65" />
             <option name="folderIconColor" value="fbe9e7" />
+            <option name="iconPack" />
+          </RegexAssociation>
+          <RegexAssociation>
+            <option name="matcher" value="^[\._]?(anthropic|claude)$" />
+            <option name="pattern" value="^[\._]?(anthropic|claude)$" />
+            <option name="defaultState" value="false" />
+            <option name="touched" value="true" />
+            <option name="iconType" value="FOLDER" />
+            <option name="name" value="Anthropic" />
+            <option name="icon" value="/anthropic.svg" />
+            <option name="iconColor" />
+            <option name="folderColor" value="D97757" />
+            <option name="folderIconColor" value="FBE9E7" />
+            <option name="iconPack" />
+          </RegexAssociation>
+          <RegexAssociation>
+            <option name="matcher" value="^[\._]?[ch]$" />
+            <option name="pattern" value="^[\._]?[ch]$" />
+            <option name="defaultState" value="false" />
+            <option name="touched" value="true" />
+            <option name="iconType" value="FOLDER" />
+            <option name="name" value="C" />
+            <option name="icon" value="/c.svg" />
+            <option name="iconColor" />
+            <option name="folderColor" value="EF5350" />
+            <option name="folderIconColor" value="FFCDD2" />
+            <option name="iconPack" />
+          </RegexAssociation>
+          <RegexAssociation>
+            <option name="matcher" value="^[\._]?(dashboard|dashboards)$" />
+            <option name="pattern" value="^[\._]?(dashboard|dashboards)$" />
+            <option name="defaultState" value="false" />
+            <option name="touched" value="true" />
+            <option name="iconType" value="FOLDER" />
+            <option name="name" value="Dashboard" />
+            <option name="icon" value="/dashboard.svg" />
+            <option name="iconColor" />
+            <option name="folderColor" value="5C6BC0" />
+            <option name="folderIconColor" value="C5CAE9" />
+            <option name="iconPack" />
+          </RegexAssociation>
+          <RegexAssociation>
+            <option name="matcher" value="^[\._]?(login|logins)$" />
+            <option name="pattern" value="^[\._]?(login|logins)$" />
+            <option name="defaultState" value="false" />
+            <option name="touched" value="true" />
+            <option name="iconType" value="FOLDER" />
+            <option name="name" value="Login" />
+            <option name="icon" value="/login.svg" />
+            <option name="iconColor" />
+            <option name="folderColor" value="42A5F5" />
+            <option name="folderIconColor" value="BBDEFB" />
             <option name="iconPack" />
           </RegexAssociation>
         </option>
