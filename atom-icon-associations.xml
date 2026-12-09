@@ -135,6 +135,19 @@
             <option name="folderIconColor" />
             <option name="iconPack" />
           </RegexAssociation>
+          <RegexAssociation>
+            <option name="matcher" value=".*\.(jsx|tsx)$" />
+            <option name="pattern" value=".*\.(jsx|tsx)$" />
+            <option name="defaultState" value="false" />
+            <option name="touched" value="true" />
+            <option name="name" value="SolidJS" />
+            <option name="icon" value="/icons/files/solidjs.svg" />
+            <option name="priority" value="1" />
+            <option name="iconColor" value="0AA0EF" />
+            <option name="folderColor" />
+            <option name="folderIconColor" />
+            <option name="iconPack" value="SOLID" />
+          </RegexAssociation>
         </option>
       </SelectedAssociations>
     </option>
@@ -348,6 +361,19 @@
             <option name="iconColor" />
             <option name="folderColor" value="42A5F5" />
             <option name="folderIconColor" value="BBDEFB" />
+            <option name="iconPack" />
+          </RegexAssociation>
+          <RegexAssociation>
+            <option name="matcher" value="^[\._]?(shopify|customers?|sections?)$" />
+            <option name="pattern" value="^[\._]?(shopify|customers?|sections?)$" />
+            <option name="defaultState" value="false" />
+            <option name="touched" value="true" />
+            <option name="iconType" value="FOLDER" />
+            <option name="name" value="Shopify" />
+            <option name="icon" value="/shopify.svg" />
+            <option name="iconColor" />
+            <option name="folderColor" value="5E8E3E" />
+            <option name="folderIconColor" value="DCEDC8" />
             <option name="iconPack" />
           </RegexAssociation>
         </option>
